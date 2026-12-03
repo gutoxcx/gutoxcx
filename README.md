@@ -1,5 +1,5 @@
 ## 👨‍💻 sobre mim
-- 🎓 estudante de informática no ifpi
+- 🎓 análise e desenvolvimento de sistemas - ifpi
 - 🔭 atualmente aprendendo java
 - ⚡ explorando o universo do back-end, com planos de me tornar full stack
 
